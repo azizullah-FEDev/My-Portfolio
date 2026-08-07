@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aziz Ullah | Front-End Developer</title>
+  <!-- Google Fonts: Poppins for clean modern look -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================
+       NAVBAR
+  ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">Aziz<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- =====================
+       HERO SECTION
+  ===================== -->
+  <section class="hero" id="home">
+
+    <!-- Animated background particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="hero-content animate-left">
+      <p class="hero-greeting">👋 Hello, I'm</p>
+      <h1 class="hero-name">Aziz Ullah</h1>
+      <!-- Typing animation text -->
+      <h2 class="hero-title">
+        I am a <span class="typing-text" id="typing"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        A passionate front-end developer building clean, beautiful,
+        and user-friendly websites using HTML, CSS & JavaScript.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View My Work 🚀</a>
+        <a href="#contact" class="btn-secondary">Hire Me</a>
+      </div>
+      <!-- Stats row -->
+      <div class="hero-stats">
+        <div class="stat">
+          <h3>2+</h3>
+          <p>Projects</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <h3>3+</h3>
+          <p>Months Learning</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <h3>100%</h3>
+          <p>Dedication</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image animate-right">
+      <!-- Rotating ring around image -->
+      <div class="image-wrapper">
+        <div class="rotating-ring"></div>
+        <div class="hero-circle">
+          <img src="profile-picture.png" alt="Aziz Ullah" />
+        </div>
+        <!-- Floating badges -->
+        <div class="badge badge-html">HTML5</div>
+        <div class="badge badge-css">CSS3</div>
+        <div class="badge badge-js">JS</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- =====================
+       ABOUT SECTION
+  ===================== -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <p class="section-label">Who Am I</p>
+      <h2 class="section-title">About <span>Me</span></h2>
+    </div>
+    <div class="about-content">
+      <div class="about-text reveal">
+        <p>Hi! I'm <strong>Aziz Ullah</strong>, a passionate front-end developer from Pakistan. I am currently learning and building real-world projects through <strong>Coursera</strong> and other online platforms.</p>
+        <p>I love turning creative ideas into beautiful, working websites. Every project I build teaches me something new, and I am always hungry to grow and improve.</p>
+        <p>I am actively looking for an <strong>internship</strong> where I can contribute to real projects, learn from experienced developers, and grow my skills in a professional environment.</p>
+        <div class="about-info">
+          <div class="info-item">
+            <span class="info-icon">👤</span>
+            <div>
+              <span class="info-label">Name</span>
+              <span class="info-value">Aziz Ullah</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Pakistan</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">💼</span>
+            <div>
+              <span class="info-label">Status</span>
+              <span class="info-value open">Open to Internship</span>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">⚡</span>
+            <div>
+              <span class="info-label">Available</span>
+              <span class="info-value">Immediately</span>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary" style="margin-top: 25px; display: inline-block;">Let's Talk →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       SKILLS SECTION
+  ===================== -->
+  <section class="skills" id="skills">
+    <div class="section-header">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon html-icon">
+          <span>&lt;/&gt;</span>
+        </div>
+        <h3>HTML5</h3>
+        <p>Semantic structure, forms, page layout, and accessibility basics.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="80"></div>
+          </div>
+          <span class="skill-percent">80%</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon css-icon">
+          <span>{css}</span>
+        </div>
+        <h3>CSS3</h3>
+        <p>Flexbox, hover effects, animations, and professional styling.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="70"></div>
+          </div>
+          <span class="skill-percent">70%</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon js-icon">
+          <span>JS</span>
+        </div>
+        <h3>JavaScript</h3>
+        <p>Variables, functions, loops, DOM manipulation basics.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="30"></div>
+          </div>
+          <span class="skill-percent">30%</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon git-icon">
+          <span>Git</span>
+        </div>
+        <h3>Git & GitHub</h3>
+        <p>Version control, uploading projects, and GitHub Pages deployment.</p>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="50"></div>
+          </div>
+          <span class="skill-percent">50%</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================
+       PROJECTS SECTION
+  ===================== -->
+  <section class="projects" id="projects">
+    <div class="section-header">
+      <p class="section-label">What I Built</p>
+      <h2 class="section-title">My <span>Projects</span></h2>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">🛒</div>
+          <div class="project-links-top">
+            <a href="https://azizullah.github.io/amazon-clone" target="_blank" title="Live Demo">🔗</a>
+            <a href="https://github.com/azizullah/amazon-clone" target="_blank" title="GitHub">📁</a>
+          </div>
+        </div>
+        <div class="project-tag">HTML & CSS</div>
+        <h3>Amazon Clone</h3>
+        <p>A pixel-perfect front-end clone of the Amazon homepage featuring navbar, hero banner, product category grid, and footer.</p>
+        <div class="project-tech">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>Flexbox</span>
+        </div>
+        <div class="project-buttons">
+          <a href="https://azizullah.github.io/amazon-clone" target="_blank" class="btn-primary">Live Demo</a>
+          <a href="https://github.com/azizullah/amazon-clone" target="_blank" class="btn-secondary">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-header">
+          <div class="project-icon">🌐</div>
+          <div class="project-links-top">
+            <a href="#" title="Live Demo">🔗</a>
+            <a href="#" title="GitHub">📁</a>
+          </div>
+        </div>
+        <div class="project-tag">HTML & CSS</div>
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website with smooth animations, dark theme, skills section, and contact information.</p>
+        <div class="project-tech">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+        </div>
+        <div class="project-buttons">
+          <a href="#" class="btn-primary">Live Demo</a>
+          <a href="#" class="btn-secondary">GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card coming-soon reveal">
+        <div class="project-header">
+          <div class="project-icon">🚀</div>
+        </div>
+        <div class="project-tag soon-tag">Coming Soon</div>
+        <h3>Product Landing Page</h3>
+        <p>A modern product landing page with hero section, features grid, testimonials, and call-to-action buttons.</p>
+        <div class="project-tech">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JS</span>
+        </div>
+        <div class="project-buttons">
+          <a href="#" class="btn-disabled">In Progress...</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================
+       CONTACT SECTION
+  ===================== -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact <span>Me</span></h2>
+    </div>
+    <p class="contact-desc">I am open to internship opportunities. Feel free to reach out anytime!</p>
+    <div class="contact-cards">
+      <div class="contact-card reveal">
+        <div class="contact-icon">✉️</div>
+        <h4>Email</h4>
+        <a href="mailto:azizullah03483@gmail.com">azizullah03483@gmail.com</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon">🔗</div>
+        <h4>LinkedIn</h4>
+        <a href="https://linkedin.com/in/azizullah0348/" target="_blank">linkedin.com/in/azizullah0348</a>
+      </div>
+      <div class="contact-card reveal">
+        <div class="contact-icon">🐙</div>
+        <h4>GitHub</h4>
+        <a href="https://github.com/azizullah-FEDev" target="_blank">github.com/azizullah-FEDev</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       FOOTER
+  ===================== -->
+  <footer class="footer">
+    <p>Designed & Built with ❤️ by <span>Aziz Ullah</span></p>
+    <p class="footer-sub">© 2024 All Rights Reserved</p>
+    <!-- Scroll to top button -->
+    <a href="#home" class="scroll-top">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
